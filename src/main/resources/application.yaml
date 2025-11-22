@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-boot-aws-s3
+
+aws:
+  credentials:
+    access-key-id: ${AWS_ACCESS_KEY_ID}
+    secret-access-key: ${AWS_SECRET_ACCESS_KEY}
+  s3:
+    region: ${AWS_REGION:us-east-1}
+    bucket-name: ${S3_BUCKET_NAME}
